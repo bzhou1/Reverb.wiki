@@ -2,4 +2,6 @@ Reverb is a rhythm-tapping, audio-visualizing game with your own imported music 
 
 https://www.youtube.com/watch?v=O4jqRHnBuZI
 
+
+[Background and Overview](https://github.com/bzhou1/Reverb/wiki/asdhofhasdf)
 Written in Python, using 
