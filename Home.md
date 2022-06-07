@@ -5,6 +5,8 @@ https://www.youtube.com/watch?v=O4jqRHnBuZI
 
 ### Pages
 [Background and Overview](https://github.com/bzhou1/Reverb/wiki/Background-and-Overview)
+
 [MVP Timeline](https://github.com/bzhou1/Reverb/wiki/MVP-Timeline)
+
 [Structural and Algorithmic Plan](https://github.com/bzhou1/Reverb/wiki/Structural-and-Algorithmic-Plan)
 
