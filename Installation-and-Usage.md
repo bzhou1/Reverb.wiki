@@ -1,4 +1,3 @@
-## Installation and Usage
 - Install HomeBrew (macOS) at https://brew.sh/
 - Open a Python terminal (or IDLE) and run the following commands:
     - import sys
